@@ -61,6 +61,10 @@ Ten Vulnerabilities:
 - How 2 Exploit: Create payloads that execute at specific times such as startup to infect a system.
 - How 2 Fix: Restrict permissions on executables and files that may be vulnerable.
 
+When it came to attempting to exploit, I came up short and was unable to figure out why my sessions didn't go through in the msfconsole. I managed to get the svchost.exe over to the Windows VM by hosting through my Kali VM, and then using Invoke-WebRequest to download the executable. I then started my msfconsole listener and then executed the file on the Windows VM, and it never turned from a Job into a Session.
+<img width="343" height="247" alt="image" src="https://github.com/user-attachments/assets/0a872d1b-b8d7-4b75-b229-79377e106b91" />
+<img width="668" height="229" alt="image" src="https://github.com/user-attachments/assets/f696bcf3-645e-4c05-9af5-09013a48a9ef" />
+
 
 
 
