@@ -102,3 +102,23 @@ Discovery and Reconnaissance LOLBin Execution
 - Why might a threat actor use wmic.exe instead of PowerShell for system queries?
 - The attacker can remain undetected, as there is no script block logging and it evades the Antimalware Scan Interface (AMSI).
 
+Execution, Download, and Defense Evasion LOLBin Execution
+
+1. wmic
+- <img width="123" height="23" alt="image" src="https://github.com/user-attachments/assets/9a70c334-108a-422d-94be-4693056e3fc3" />
+- Attackers can use wmic to blend in with normal administrative traffic and do commands on the sly.
+2. vssadmin
+- <img width="528" height="79" alt="image" src="https://github.com/user-attachments/assets/f7c1d65f-82f5-466c-9ca8-e7409f7882d8" />
+- Attackers can use vssadmin commands like: "vssadmin delete shadows /all /quiet" to delete copies without generating extra noise or prompting confirmation, which can also allow them to blend in with routine backup deletion.
+3. netsh
+- <img width="153" height="27" alt="image" src="https://github.com/user-attachments/assets/56b0e370-c14f-4e97-b615-b677de6688ef" />
+- Attackers can use netsh to change network routing and hide it inside actual traffic flows using port proxies.
+4. taskkill
+- <img width="362" height="87" alt="image" src="https://github.com/user-attachments/assets/3ee64e87-79c8-4f29-8613-ec1369d42701" />
+- Attackers can shut down detection software if an alert system is not properly set up, and can blend in with management traffic.
+5. certutil
+- <img width="245" height="27" alt="image" src="https://github.com/user-attachments/assets/5ac98313-be23-4dd7-8cdc-3894225b9b96" />
+- Attackers can use flags like "-urlcache" to download files remotely under the disguise of normal operations, as well as can sometimes completely avoid DNS detection.
+6. makecab
+- <img width="376" height="166" alt="image" src="https://github.com/user-attachments/assets/7f9b5c00-0621-4347-9162-ba67de3033e7" />
+- Attackers can bundle sensitive files into a cabinet archive, which could hide file types, and can be named something trusted like inside a McAfee folder. They can also make use of alternate data streams.
