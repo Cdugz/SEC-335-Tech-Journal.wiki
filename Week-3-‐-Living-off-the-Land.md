@@ -25,38 +25,77 @@ LOLBin Identification and Documentation
 - Legitimate Function: Used to manage digital certificates, troubleshoot Public Key Infrastructure, and configure Certificate Services.
 - How it is abused: Can be used as an alternative to curl to download payloads from remote servers, as well as hide payloads in alternate data streams.
 - MITRE ATT&CK Technique: T1140: Deobfuscate/Decode Files or Information/T1105: Ingress Tool Transfer
-6. dnscmd
-- Binary Name and Full Path: dnscmd.exe
-- Legitimate Function:
-- How it is abused:
-- MITRE ATT&CK Technique:
-7.
-- Binary Name and Full Path:
-- Legitimate Function:
-- How it is abused:
-- MITRE ATT&CK Technique:
-8.
-- Binary Name and Full Path:
-- Legitimate Function:
-- How it is abused:
-- MITRE ATT&CK Technique:
-9.
-- Binary Name and Full Path:
-- Legitimate Function:
-- How it is abused:
-- MITRE ATT&CK Technique:
-10.
-- Binary Name and Full Path:
-- Legitimate Function:
-- How it is abused:
-- MITRE ATT&CK Technique:
-11.
-- Binary Name and Full Path:
-- Legitimate Function:
-- How it is abused:
-- MITRE ATT&CK Technique:
-12.
-- Binary Name and Full Path:
-- Legitimate Function:
-- How it is abused:
-- MITRE ATT&CK Technique:
+6. dnscmd 
+- Binary Name and Full Path: dnscmd.exe C:\Windows\System32\dnscmd.exe
+- Legitimate Function: Command line way to manage Windows DNS Servers
+- How it is abused: Attacker can use DnsAdmins access to point DNS to a malicious DLL (Dynamic Link Library) that is hosted on a local or remote SMB share.
+- MITRE ATT&CK Technique: T1574.002: Hijack Execution Flow: DLL Side-Loading
+7. wmic
+- Binary Name and Full Path: wmic.exe C:\Windows\System32\wmic.exe
+- Legitimate Function: Provide a terminal for administrators to manage Windows hardware, and processes.
+- How it is abused: Attackers can use wmic and its newer version the WMI (Windows Management Instrumentation) to run commands, spy on systems, and move across networks.
+- MITRE ATT&CK Technique: T1047
+8. makecab
+- Binary Name and Full Path: makecab.exe C:\Windows\System32\makecab.exe
+- Legitimate Function: Used to compress files into Cabinet (.cab) archives.
+- How it is abused: Attackers can use it to write data into ADS as well as possibly using cabinet files to evade detection. Attackers can also more easily pull off data exfiltration this way.
+- MITRE ATT&CK Technique: T1560.001: Archive Collected Data: Archive via Utility
+9. quser
+- Binary Name and Full Path: quser.exe C:\Windows\System32\quser.exe
+- Legitimate Function: Can be used to display info about users currently logged into a local machine or a Remote Desktop Session Host server.
+- How it is abused: Attackers can see who is logged into the compromised machine and primarily look for high-privilege users, either to abuse or avoid.
+- MITRE ATT&CK Technique: T1033: System Owner/User Discovery/ T1087.001: Local Account
+10. ldifde
+- Binary Name and Full Path: ldifde.exe C:\Windows\System32\ldifde.exe
+- Legitimate Function: Used to import/export/modify Active Directory users, groups, or OUs in bulk.
+- How it is abused: Attackers can query directory objects, and can be used to export AD data.
+- MITRE ATT&CK Technique: T1087: Account Discovery
+11. vssadmin
+- Binary Name and Full Path: vssadmin.exe C:\Windows\System32\vssadmin.exe
+- Legitimate Function: Used for managing the Volume Shadow Copy Service (VSS), which can create, resize, list, and delete shadow copies (point-in-time snapshots of a volume), is used for backups.
+- How it is abused: Attackers most notably use it to make a shadow copy of the volume that holds C:\Windows\NTDS\ntds.dit since it is normally locked. Attackers then crack it offline for full domain control.
+- MITRE ATT&CK Technique: T1006: Direct Volume Access
+12. wevtutil
+- Binary Name and Full Path: wevtutil.exe C:\Windows\System32\wevtutil.exe
+- Legitimate Function: CMD tool for querying, exporting, and managing event logs, which can include retrieving event data, setting properties, as well as clearing/archiving and more.
+- How it is abused: Can be abused to erase evidence of attacker activity, can also be used to search for successful logins.
+- MITRE ATT&CK Technique: T1070.001: - Indicator Removal: Clear Windows Event Logs/T1654: Log Enumeration
+
+Discovery and Reconnaissance LOLBin Execution
+
+1. quser
+- <img width="467" height="53" alt="image" src="https://github.com/user-attachments/assets/5f961eb1-834a-4f99-8467-205bc14568c4" />
+- This LOLBin reveals all logged in users on the device. T1033: System Owner/User Discovery/T1087.001: Local Account
+
+2. tasklist
+- <img width="387" height="418" alt="image" src="https://github.com/user-attachments/assets/06eb45f1-3e5a-46dc-9aa9-e8cd28796dfa" />
+- This LOLBin reveals all running processes on the device.
+
+3. nltest
+- <img width="439" height="38" alt="image" src="https://github.com/user-attachments/assets/3913c5f2-ad79-44ba-871c-47f469c7384b" />
+- This LOLBin, with this parameter, is supposed to reveal the domain controllers on the domain.
+
+4. wevtutil
+- <img width="233" height="220" alt="image" src="https://github.com/user-attachments/assets/8e389610-873a-4f8e-9c6d-eef3f1316a7c" />
+- This LOLBIN, with this parameter, reveals all event log names.
+
+5. netstat
+- <img width="352" height="80" alt="image" src="https://github.com/user-attachments/assets/965167a2-b4ab-494c-b740-57a88265f094" />
+- This LOLBin reveals active network connections and routing tables.
+
+6. ntdsutil
+-
+-
+
+7. ping
+-
+-
+
+8. dnscmd
+-
+-
+
+- Which binary revealed the most useful information for lateral movement? 
+- Which binary's output would be most suspicious to a defender? 
+- Why might a threat actor use wmic.exe instead of PowerShell for system queries?
+
