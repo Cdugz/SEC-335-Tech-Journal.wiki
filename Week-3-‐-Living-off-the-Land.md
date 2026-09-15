@@ -59,7 +59,7 @@ LOLBin Identification and Documentation
 - Binary Name and Full Path: wevtutil.exe C:\Windows\System32\wevtutil.exe
 - Legitimate Function: CMD tool for querying, exporting, and managing event logs, which can include retrieving event data, setting properties, as well as clearing/archiving and more.
 - How it is abused: Can be abused to erase evidence of attacker activity, can also be used to search for successful logins.
-- MITRE ATT&CK Technique: T1070.001: - Indicator Removal: Clear Windows Event Logs/T1654: Log Enumeration
+- MITRE ATT&CK Technique: T1070.001: Indicator Removal: Clear Windows Event Logs/T1654: Log Enumeration
 
 Discovery and Reconnaissance LOLBin Execution
 
@@ -69,33 +69,36 @@ Discovery and Reconnaissance LOLBin Execution
 
 2. tasklist
 - <img width="387" height="418" alt="image" src="https://github.com/user-attachments/assets/06eb45f1-3e5a-46dc-9aa9-e8cd28796dfa" />
-- This LOLBin reveals all running processes on the device.
+- This LOLBin reveals all running processes on the device. T1057: Process Discovery
 
 3. nltest
 - <img width="439" height="38" alt="image" src="https://github.com/user-attachments/assets/3913c5f2-ad79-44ba-871c-47f469c7384b" />
-- This LOLBin, with this parameter, is supposed to reveal the domain controllers on the domain.
+- This LOLBin, with this parameter, is supposed to reveal the domain controllers on the domain. T1482: Domain Trust Discovery
 
 4. wevtutil
 - <img width="233" height="220" alt="image" src="https://github.com/user-attachments/assets/8e389610-873a-4f8e-9c6d-eef3f1316a7c" />
-- This LOLBIN, with this parameter, reveals all event log names.
+- This LOLBIN, with this parameter, reveals all event log names. T1070.001: Indicator Removal: Clear Windows Event Logs/T1654: Log Enumeration
 
 5. netstat
 - <img width="352" height="80" alt="image" src="https://github.com/user-attachments/assets/965167a2-b4ab-494c-b740-57a88265f094" />
-- This LOLBin reveals active network connections and routing tables.
+- This LOLBin reveals active network connections and routing tables. T1049: System Network Connections Discovery
 
 6. ntdsutil
--
--
+- <img width="307" height="33" alt="image" src="https://github.com/user-attachments/assets/fdbaae34-db21-4538-a71d-f55b33e61723" />
+- This LOLBin is supposed to open a prompt within cmd to allow access to various AD menus. T1003.003: OS Credential Dumping: NTDS
 
-7. ping
--
--
+7. ping 
+- <img width="296" height="149" alt="image" src="https://github.com/user-attachments/assets/9a7d9658-6639-4b9a-857d-abbebf79620c" />
+- This LOLBin reveals connection status to attackers. T1018: Remote System Discovery/T1016.001: Internet Connection Discovery/T1016: System Network Configuration Discovery/T1678: Delay Execution/T1095: Non-Application Layer Protocol
 
 8. dnscmd
--
--
+- <img width="324" height="38" alt="image" src="https://github.com/user-attachments/assets/234cf3c3-1cba-49e1-b44f-596368662708" />
+- This LOLBin is "apparently" not installed by default on most workstations, however, allows attackers to manage and troubleshoot DNS servers, as well as connect to fraudulent DLLs. T1574.002: Hijack Execution Flow: DLL Side-Loading
 
 - Which binary revealed the most useful information for lateral movement? 
+- Likely either quser or nltest.
 - Which binary's output would be most suspicious to a defender? 
+- Likely either wevtutil or tasklist.
 - Why might a threat actor use wmic.exe instead of PowerShell for system queries?
+- The attacker can remain undetected, as there is no script block logging and it evades the Antimalware Scan Interface (AMSI).
 
