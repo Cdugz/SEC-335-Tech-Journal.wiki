@@ -132,6 +132,24 @@ Execution, Download, and Defense Evasion LOLBin Execution
 
  LOLBin Detection and Threat Report
 
+<img width="511" height="251" alt="image" src="https://github.com/user-attachments/assets/7a418c61-fa42-4588-8f08-433e87336d29" />
+
+
+LOLBins are native commands to the system and are important because they are preinstalled tools and allow attackers to have easily undetectable access to the system depending on the command. LOLBins are used by all kinds of threat actors, but most notibly nation-state actors and ransomware operatives.
+<img width="123" height="23" alt="image" src="https://github.com/user-attachments/assets/9a70c334-108a-422d-94be-4693056e3fc3" />
+<img width="362" height="87" alt="image" src="https://github.com/user-attachments/assets/3ee64e87-79c8-4f29-8613-ec1369d42701" />
+<img width="296" height="149" alt="image" src="https://github.com/user-attachments/assets/9a7d9658-6639-4b9a-857d-abbebf79620c" />
+
+For detection recommendations, it is recommended to set up Parent-Child process monitoring and as well as watching for suspicious flags or syntax usage.
+
+For mitigation recommendations, it is recommended to block unnecessary outbound connections like from certutil.exe or regsvr32.exe, as well as applying least privilege policies, tightening execution control privilege levels, use Endpoint Detection and Response systems, set up detailed logging environments, and more.
+
+- Which LOLBin would be hardest to detect with standard logging?
+- Likely wmic/WMI.
+- What is the trade-off between blocking LOLBin execution and breaking legitimate system functionality?
+- Many of these LOLBins are essential to overall performance for the system, so blocking them would bring operative capabilities to a standstill, so it is necessary for some of these gaps to remain open, you just have to patch it with detection methods.
+- How would you prioritize which LOLBins to monitor first?
+- I would prioritize near-administrative access LOLBins like wmic, nltest, and any outbound services like ping or certutil the most with fortifications, because they are the most dangerous ones.
 
 
 
