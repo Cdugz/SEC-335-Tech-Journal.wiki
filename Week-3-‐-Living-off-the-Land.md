@@ -122,3 +122,16 @@ Execution, Download, and Defense Evasion LOLBin Execution
 6. makecab
 - <img width="376" height="166" alt="image" src="https://github.com/user-attachments/assets/7f9b5c00-0621-4347-9162-ba67de3033e7" />
 - Attackers can bundle sensitive files into a cabinet archive, which could hide file types, and can be named something trusted like inside a McAfee folder. They can also make use of alternate data streams.
+
+- Which LOLBin can download files without triggering typical firewall alerts?
+- CertUtil.exe
+- How can regsvr32.exe execute code without writing files to disk?
+- It does this by downloading and running COM scriptlets through a URL given to the command line.
+- Why is msbuild.exe dangerous in environments with .NET installed?
+- It can allow attackers to input raw C# code into the Inline Tasks capability, which eventually can automatically execute the code.
+
+ LOLBin Detection and Threat Report
+
+
+
+
