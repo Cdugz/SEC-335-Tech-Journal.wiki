@@ -86,4 +86,7 @@
 <img width="530" height="348" alt="image" src="https://github.com/user-attachments/assets/f5470685-56ad-436c-b2c9-cbacaf08e7af" />
 
 
+**COMMAND USED FOR REDIRECTING:**
+- LOLBIN > C:\Users\champuser\temp\*.txt
+
 
