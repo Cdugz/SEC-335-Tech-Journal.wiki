@@ -3,7 +3,7 @@
 12 LOLBINs and their output files:
 
 - whoami /all
-- output file:
+  - output file:
 
 - tasklist
 - output file:
