@@ -3,7 +3,9 @@
 12 LOLBINs and their output files:
 
 - whoami /all
-  - output file:
+  - output file: 
+<img width="719" height="496" alt="image" src="https://github.com/user-attachments/assets/7bce1222-68bb-4e5a-b96f-f7c725611844" />
+
 
 - tasklist
   - output file:
