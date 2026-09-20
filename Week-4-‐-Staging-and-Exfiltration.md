@@ -6,34 +6,34 @@
   - output file:
 
 - tasklist
-- output file:
+  - output file:
 
 - netstat
-- output file:
+  - output file:
 
 - sc query
-- output file:
+  - output file:
 
 - net user
-- output file:
+  - output file:
 
 - net localgroup
-- output file:
+  - output file:
 
 - net localgroup administrators
-- output file:
+  - output file:
 
 - netsh
-- output file:
+  - output file:
 
 - netsh advfirewall show allprofiles
-- output file:
+  - output file:
 
 - arp -a
-- output file:
+  - output file:
 
 - net session
-- output file:
+  - output file:
 
 - systeminfo
-- output file:
+  - output file:
