@@ -89,4 +89,9 @@
 **COMMAND USED FOR REDIRECTING:**
 - LOLBIN > C:\Users\champuser\temp\*.txt
 
+**COMMAND USED FOR COMPACTING THE FILES:**
+- & "C:\Program Files\7-Zip\7z.exe" a archive.zip C:\Users\champuser\temp
+
+[text](url)
+
 
