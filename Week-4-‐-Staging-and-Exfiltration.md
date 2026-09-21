@@ -92,6 +92,12 @@
 **COMMAND USED FOR COMPACTING THE FILES:**
 - & "C:\Program Files\7-Zip\7z.exe" a archive.zip C:\Users\champuser\temp
 
-[text](url)
+**ADDITIONAL RESEARCH - 5 LOLBINS:**
+- Diskshadow.exe
+- Uses/flags:
+  - diskshadow.exe /s file.txt
+  - diskshadow> exec file.exe
+- Diskshadow is a tool that exposes the core functionality of the Volume Shadow Copy Service (VSS).
+  - Attackers may use it to execute commands from a prepared diskshadow script in order to exfiltrate data from VSS, or execute commands using diskshadow in order to spawn child processes, being able to bypass defensive counter measures.
 
 
