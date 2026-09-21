@@ -91,6 +91,7 @@
 
 **COMPRESSION TECHNIQUE COMMANDS:**
 - 7zip:
+  - 
 - tar:
 - Compress-Archive:
 - makecab:
