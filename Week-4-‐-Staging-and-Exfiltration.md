@@ -91,10 +91,19 @@
 
 **COMPRESSION TECHNIQUE COMMANDS:**
 - 7zip:
-  - 
+  - <img width="912" height="210" alt="image" src="https://github.com/user-attachments/assets/7a7cc469-0e26-45be-8b70-0c3974a61942" />
+
 - tar:
+  - <img width="851" height="19" alt="image" src="https://github.com/user-attachments/assets/0a5d3a18-e2c9-423a-aeb6-91e3b814b8a2" />
+
 - Compress-Archive:
+  - <img width="951" height="16" alt="image" src="https://github.com/user-attachments/assets/66e4e924-5d4e-4946-b02a-ffdfd6965d09" />
+
 - makecab:
+  - <img width="576" height="155" alt="image" src="https://github.com/user-attachments/assets/e7154d0b-2d6a-4697-83d2-0cfff75d58c1" />
+  - <img width="754" height="515" alt="image" src="https://github.com/user-attachments/assets/fd05fbea-c856-4cd0-a6fa-cde2f34c65d7" />
+
+
 
 **ADDITIONAL RESEARCH - 5 LOLBINS:**
 - Diskshadow.exe
