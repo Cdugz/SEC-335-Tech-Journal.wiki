@@ -89,8 +89,11 @@
 **COMMAND USED FOR REDIRECTING:**
 - LOLBIN > C:\Users\champuser\temp\*.txt
 
-**COMMAND USED FOR COMPACTING THE FILES:**
-- & "C:\Program Files\7-Zip\7z.exe" a archive.zip C:\Users\champuser\temp
+**COMPRESSION TECHNIQUE COMMANDS:**
+- 7zip:
+- tar:
+- Compress-Archive:
+- makecab:
 
 **ADDITIONAL RESEARCH - 5 LOLBINS:**
 - Diskshadow.exe
