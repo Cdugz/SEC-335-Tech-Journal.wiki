@@ -1,6 +1,6 @@
 **TASK 1: ENUMERATION**
 
-12 LOLBINs and their output files:
+12 LOLBINs and their outputs:
 
 - whoami /all
   - output: 
