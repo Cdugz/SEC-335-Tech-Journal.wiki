@@ -170,6 +170,15 @@
 - Kali arp.txt:
 <img width="515" height="751" alt="image" src="https://github.com/user-attachments/assets/a550287f-be1a-4037-ad15-94a91de254cc" />
 
+**Task 4: Non-Standard Protocol Exfiltration**
+
+I researched using dnscat2 and ICMP exfiltration, but was unable to get either to work.
+- Managed to get a successful dnscat2 session after much trial and error but ICMP I was unable to figure out.
+- dnscat2 session running:
+- <img width="610" height="166" alt="image" src="https://github.com/user-attachments/assets/b7ef2b41-835e-4686-af98-560328cf9250" />
+- As well as this, I managed to get an output for an attempt at encoding my files.zip in base64, but was unable to find the base64.64 file, nor a proper solution within a reasonable amount of time.
+- <img width="1025" height="698" alt="image" src="https://github.com/user-attachments/assets/92067731-5411-4ba8-be57-43a0f831262a" />
+
 
 
 
