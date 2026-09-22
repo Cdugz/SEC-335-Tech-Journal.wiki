@@ -144,5 +144,31 @@
 - Scriptrunner is used as a native script launcher for Microsoft Application Virtualization (App-V)
   - Attackers may use it to execute binary through proxy binary to evade defensive counter measures, or the same thing but from an external server.
 
+**Task 2: Exfiltration via C2 Channel**
+
+**Tech Journal Requirements:**
+
+(1) screenshot of the Meterpreter session established
+- <img width="650" height="255" alt="image" src="https://github.com/user-attachments/assets/0e9ab138-4a5f-4eaf-809b-cd54e74e4259" />
+
+(2) screenshot showing successful download of each archive,
+- <img width="646" height="463" alt="image" src="https://github.com/user-attachments/assets/396f4ae3-02f8-47a0-b7c8-f2fda3289d9a" />
+
+(3) output of ls -la on the Kali side showing all transferred files with correct sizes.
+- <img width="615" height="82" alt="image" src="https://github.com/user-attachments/assets/ccaa18ab-748b-48a3-b673-7948c039806c" />
+
+**Task 3: Archive Decompression and Verification**
+
+**Tech Journal Requirements:**
+
+(1) video showing each decompression,
+
+(2) verification that at least one file from each archive is readable and matches the original.
+- Original arp.txt:
+<img width="521" height="707" alt="image" src="https://github.com/user-attachments/assets/f9eb0e37-31ae-459e-a5e2-6c80127eaa19" />
+- Kali arp.txt:
+<img width="515" height="751" alt="image" src="https://github.com/user-attachments/assets/a550287f-be1a-4037-ad15-94a91de254cc" />
+
+
 
 
