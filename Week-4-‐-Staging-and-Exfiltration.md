@@ -163,6 +163,7 @@
 
 (1) video showing each decompression,
 - [Decompression Video](https://github.com/Cdugz/SEC-335-Tech-Journal/blob/main/week4decompression.mp4)
+
 (2) verification that at least one file from each archive is readable and matches the original.
 - Original arp.txt:
 <img width="521" height="707" alt="image" src="https://github.com/user-attachments/assets/f9eb0e37-31ae-459e-a5e2-6c80127eaa19" />
