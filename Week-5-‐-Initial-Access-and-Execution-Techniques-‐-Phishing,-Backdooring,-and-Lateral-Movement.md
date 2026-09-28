@@ -24,3 +24,20 @@
 <img width="671" height="196" alt="image" src="https://github.com/user-attachments/assets/8d261965-711c-4212-adec-b5ffb009a916" />
 <img width="704" height="157" alt="image" src="https://github.com/user-attachments/assets/8356e063-001d-45d0-8240-3105c06b2c98" />
 
+**Task 4: RDP as Initial Access**
+
+Submission Requirements:
+- Video of the RDP connection
+- RDP is used by threat actors to gain interactive GUI control over a victim's system and be able to avoid traditional detection filters.
+- MITRE ATT%CK ID: T1021.001 (Remote Services: Remote Desktop Protocol)
+
+Questions to Answer:
+- How does an RDP session differ from a Meterpreter session in terms of attacker capabilities?
+  - The RDP session provides an attacker with an interactable gui interface of the victim as opposed to a console based platform.
+- Why is RDP a preferred method for attackers who want to interact with a graphical environment?
+  - Presumably because it functions as if it was your own desktop, the interface and all is right there and easily accessible.
+- What network monitoring indicators would suggest unauthorized RDP access?
+  - Usually spikes in 3389 TCP traffic, external IP connections, and strangely timed logon events.
+- How can organizations restrict RDP access to reduce the attack surface?
+  - Organizations could close port 3389 on external firewalls, and force RDP through VPNs, as well as implement IP whitelisting.
+
