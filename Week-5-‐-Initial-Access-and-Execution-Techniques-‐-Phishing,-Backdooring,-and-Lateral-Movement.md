@@ -1,6 +1,6 @@
 **Task 1: Macro Creation and Delivery**
 Submission Requirements:
-- Video
+- [Video](https://github.com/Cdugz/SEC-335-Tech-Journal/blob/main/Macro.mp4)
   - After much troubleshooting, was unable to get the session to start.
 - How does the macro achieve code execution?
 - MITRE ATT%CK ID: T1059.005 (Visual Basic)
