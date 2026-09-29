@@ -7,6 +7,7 @@ Submission Requirements:
 - MITRE ATT%CK ID: T1059.005 (Visual Basic)
 
 Questions to Answer:
+
 - Why is the "AutoOpen" macro name significant?
 - What defensive measures can organizations implement to block macro-based attacks?
 
