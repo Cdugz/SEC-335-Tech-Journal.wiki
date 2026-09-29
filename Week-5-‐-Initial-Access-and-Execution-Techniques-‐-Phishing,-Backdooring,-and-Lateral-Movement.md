@@ -3,6 +3,7 @@ Submission Requirements:
 - [Video](https://github.com/Cdugz/SEC-335-Tech-Journal/blob/main/Macro.mp4)
   - After much troubleshooting, was unable to get the session to start.
 - How does the macro achieve code execution?
+  - Using event handler keywords, the Macro can be activated and be interpreted by the VBA engine to turn written phrases into commands.
 - MITRE ATT%CK ID: T1059.005 (Visual Basic)
 
 **Task 2: Backdoor an Executable**
