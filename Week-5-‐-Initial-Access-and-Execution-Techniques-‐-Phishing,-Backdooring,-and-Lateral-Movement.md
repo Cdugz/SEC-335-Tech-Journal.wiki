@@ -6,10 +6,12 @@ Submission Requirements:
   - Using event handler keywords, the Macro can be activated and be interpreted by the VBA engine to turn written phrases into commands.
 - MITRE ATT%CK ID: T1059.005 (Visual Basic)
 
-Questions to Answer:
+**Questions to Answer:**
 
-- Why is the "AutoOpen" macro name significant?
-- What defensive measures can organizations implement to block macro-based attacks?
+Why is the "AutoOpen" macro name significant?
+-
+What defensive measures can organizations implement to block macro-based attacks?
+-
 
 **Task 2: Backdoor an Executable**
 Submission Requirements:
@@ -18,14 +20,14 @@ Submission Requirements:
   -
 - MITRE ATT%CK ID: 
 
-Questions to Answer:
+**Questions to Answer:**
 
-- Why is it so difficult for antivirus software to detect backdoored executables?
-  -
-- How could an attacker distribute a backdoored executable at scale?
-  -
-- What is the risk of using unsigned or unverified software from third-party sources?
-  -
+Why is it so difficult for antivirus software to detect backdoored executables?
+-
+How could an attacker distribute a backdoored executable at scale?
+-
+What is the risk of using unsigned or unverified software from third-party sources?
+-
 
 **Task 3: Credential-Based Lateral Movement with PSExec**
 - Regardless of my days of troubleshooting for this one, I was unable to get this to work.
@@ -50,13 +52,14 @@ Questions to Answer:
 
 Questions to Answer:
 
-- Why would you use reverse_https instead of reverse_tcp?
-  -
-- Why is using a non-default port important for operational security?
-  -
-- Which of the 9 enumeration commands revealed the most valuable information for lateral movement?
-  -
-- How does the getuid output confirm the stolen credential attack was successful?
+Why would you use reverse_https instead of reverse_tcp?
+-
+Why is using a non-default port important for operational security?
+-
+Which of the 9 enumeration commands revealed the most valuable information for lateral movement?
+-
+How does the getuid output confirm the stolen credential attack was successful?
+-
 
 **Task 4: RDP as Initial Access**
 
@@ -67,12 +70,12 @@ Submission Requirements:
 
 Questions to Answer:
 
-- How does an RDP session differ from a Meterpreter session in terms of attacker capabilities?
-  - The RDP session provides an attacker with an interactable gui interface of the victim as opposed to a console based platform.
-- Why is RDP a preferred method for attackers who want to interact with a graphical environment?
-  - Presumably because it functions as if it was your own desktop, the interface and all is right there and easily accessible.
-- What network monitoring indicators would suggest unauthorized RDP access?
-  - Usually spikes in 3389 TCP traffic, external IP connections, and strangely timed logon events.
-- How can organizations restrict RDP access to reduce the attack surface?
-  - Organizations could close port 3389 on external firewalls, and force RDP through VPNs, as well as implement IP whitelisting.
+How does an RDP session differ from a Meterpreter session in terms of attacker capabilities?
+- The RDP session provides an attacker with an interactable gui interface of the victim as opposed to a console based platform.
+Why is RDP a preferred method for attackers who want to interact with a graphical environment?
+- Presumably because it functions as if it was your own desktop, the interface and all is right there and easily accessible.
+What network monitoring indicators would suggest unauthorized RDP access?
+- Usually spikes in 3389 TCP traffic, external IP connections, and strangely timed logon events.
+How can organizations restrict RDP access to reduce the attack surface?
+- Organizations could close port 3389 on external firewalls, and force RDP through VPNs, as well as implement IP whitelisting.
 
