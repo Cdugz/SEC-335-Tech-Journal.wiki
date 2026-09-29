@@ -1,5 +1,9 @@
 **Task 1: Macro Creation and Delivery**
-
+Submission Requirements:
+- Video
+  - After much troubleshooting, was unable to get the session to start.
+- How does the macro achieve code execution?
+- MITRE ATT%CK ID: T1059.005 (Visual Basic)
 
 **Task 2: Backdoor an Executable**
 
