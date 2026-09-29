@@ -6,7 +6,24 @@ Submission Requirements:
   - Using event handler keywords, the Macro can be activated and be interpreted by the VBA engine to turn written phrases into commands.
 - MITRE ATT%CK ID: T1059.005 (Visual Basic)
 
+Questions to Answer:
+- Why is the "AutoOpen" macro name significant?
+- What defensive measures can organizations implement to block macro-based attacks?
+
 **Task 2: Backdoor an Executable**
+Submission Requirements:
+- [Video](url)
+- How does this technique achieve persistence and evasion?
+  -
+- MITRE ATT%CK ID: 
+
+Questions to Answer:
+- Why is it so difficult for antivirus software to detect backdoored executables?
+  -
+- How could an attacker distribute a backdoored executable at scale?
+  -
+- What is the risk of using unsigned or unverified software from third-party sources?
+  -
 
 **Task 3: Credential-Based Lateral Movement with PSExec**
 - Regardless of my days of troubleshooting for this one, I was unable to get this to work.
@@ -28,6 +45,15 @@ Submission Requirements:
   - Investigated PSExec module info output
 <img width="671" height="196" alt="image" src="https://github.com/user-attachments/assets/8d261965-711c-4212-adec-b5ffb009a916" />
 <img width="704" height="157" alt="image" src="https://github.com/user-attachments/assets/8356e063-001d-45d0-8240-3105c06b2c98" />
+
+Questions to Answer:
+- Why would you use reverse_https instead of reverse_tcp?
+  -
+- Why is using a non-default port important for operational security?
+  -
+- Which of the 9 enumeration commands revealed the most valuable information for lateral movement?
+  -
+- How does the getuid output confirm the stolen credential attack was successful?
 
 **Task 4: RDP as Initial Access**
 
