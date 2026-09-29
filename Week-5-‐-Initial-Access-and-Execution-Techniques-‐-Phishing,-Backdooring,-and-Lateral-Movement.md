@@ -31,7 +31,7 @@ Submission Requirements:
 **Task 4: RDP as Initial Access**
 
 Submission Requirements:
-- Video of the RDP connection
+- [Video of the RDP connection](https://github.com/Cdugz/SEC-335-Tech-Journal/blob/main/RDPvideo.mp4)
 - RDP is used by threat actors to gain interactive GUI control over a victim's system and be able to avoid traditional detection filters.
 - MITRE ATT%CK ID: T1021.001 (Remote Services: Remote Desktop Protocol)
 
