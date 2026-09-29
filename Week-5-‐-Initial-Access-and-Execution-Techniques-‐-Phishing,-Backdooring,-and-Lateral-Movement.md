@@ -19,6 +19,7 @@ Submission Requirements:
 - MITRE ATT%CK ID: 
 
 Questions to Answer:
+
 - Why is it so difficult for antivirus software to detect backdoored executables?
   -
 - How could an attacker distribute a backdoored executable at scale?
@@ -48,6 +49,7 @@ Questions to Answer:
 <img width="704" height="157" alt="image" src="https://github.com/user-attachments/assets/8356e063-001d-45d0-8240-3105c06b2c98" />
 
 Questions to Answer:
+
 - Why would you use reverse_https instead of reverse_tcp?
   -
 - Why is using a non-default port important for operational security?
@@ -64,6 +66,7 @@ Submission Requirements:
 - MITRE ATT%CK ID: T1021.001 (Remote Services: Remote Desktop Protocol)
 
 Questions to Answer:
+
 - How does an RDP session differ from a Meterpreter session in terms of attacker capabilities?
   - The RDP session provides an attacker with an interactable gui interface of the victim as opposed to a console based platform.
 - Why is RDP a preferred method for attackers who want to interact with a graphical environment?
