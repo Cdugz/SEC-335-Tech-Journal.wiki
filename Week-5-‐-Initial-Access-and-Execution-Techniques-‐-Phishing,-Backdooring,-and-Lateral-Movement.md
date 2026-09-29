@@ -15,7 +15,7 @@ What defensive measures can organizations implement to block macro-based attacks
 
 **Task 2: Backdoor an Executable**
 Submission Requirements:
-- [Video](url)
+- [Video](https://github.com/Cdugz/SEC-335-Tech-Journal/blob/main/backdoor.mp4)
 - How does this technique achieve persistence and evasion?
   - The -k within the code peforms the payload injection at the same time as the main program, just in a separate instance, letting the oblivious user stay oblivious as they seemly just opened standard putty.
 - MITRE ATT%CK ID: T1195.002 (Supply Chain Compromise) and T1036 (Masquerading)
