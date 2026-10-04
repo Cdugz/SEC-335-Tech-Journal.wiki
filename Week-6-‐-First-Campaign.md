@@ -2,8 +2,8 @@
 
 # Penetration Test Report: Acme Corp Internal Network
 
-**Date:** October 12, 2026
-**Tester:** Your Name
+**Date:** October 3, 2026
+**Tester:** Cameron
 **Target Host:** WS-ACME-042 (Windows 10 Pro)
 **Objective:** Validate internal lateral movement and privilege escalation controls.
 
@@ -12,6 +12,10 @@
 The assessment identified a critical misconfiguration in the local security policy that allowed for local privilege escalation from standard user to SYSTEM. Additionally, unencrypted data staging practices were observed. These findings indicate a need for stricter application control policies and encryption requirements for temporary files.
 
 ## 2. Methodology
+
+### Phase 0: RAT Development
+**Commands Used:**
+
 
 ### Phase 1: Initial Access
 **Vector:** Spearphishing Attachment (VBA Macro)
