@@ -79,10 +79,10 @@ Data compressed using `& "C:\Program Files\7-Zip/7z.exe" a enum.7z enum.ps1`
 
 ### Phase 3: Exfiltration
 **Method:** ICMP Tunneling via `python`
-**Justification:** ICMP traffic is often allowed for network diagnostics and is rarely logged in detail by perimeter firewalls, unlike HTTP/HTTPS.
+**Justification:** Although not undetectable, ICMP traffic is widely allowed in order to help the overall network environment, and a suspicious ICMP packet might be overlooked if there are peak traffic hours.
 
 **Detection Risk:**
-High volume of ICMP echo requests with large payloads may trigger IDS signatures for tunneling tools.
+Suspicious large payloads, inbound/outbound traffic asymmetry, and the packets themselves can be inspected, leading to quite a few options for detection.
 
 **Verification on C2:**
 ```bash
