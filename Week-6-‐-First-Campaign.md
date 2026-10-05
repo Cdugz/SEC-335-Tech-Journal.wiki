@@ -59,10 +59,11 @@ Upon execution, the following session was established:
 
 | Module | Command | Key Findings |
 | :--- | :--- | :--- |
-| sysinfo | `sysinfo` | Windows 10 Pro, Build 19045, x64 |
-| getprivs | `getprivs` | User is not in Administrators group |
-| hashdump | `hashdump` | Failed (requires SYSTEM) |
-| service scan | `service list` | Identified "PrintSpooler" running as SYSTEM |
+| sysinfo | `sysinfo` | Windows 10, Build 17763, x64 |
+| getuid | `getuid` | Server username is DESKTOP-64LA2VE\champuser |
+| idletime | `idletime` | User has been idle for: 1 min 49 secs |
+| getsystem | `getsystem` | ... got system via technique 1 (Named Pipe Impersonation (In Memory/Admin)). |
+- Was NOT expecting `getsystem` to work at all!
 
 **Custom Script:**
 Deployed `enum.ps1` to gather registry keys related to autoruns. Output appended to `staging_data.txt`.
