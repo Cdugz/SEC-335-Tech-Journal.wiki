@@ -93,9 +93,9 @@ All chunks received.
 
 $ ls -l data.7z
 -rw-rw-r-- 1 champuser champuser 269 Oct 5 17:26 enum1.7z
-<img width="295" height="417" alt="image" src="https://github.com/user-attachments/assets/cec1cf0f-c587-4a8d-a64d-fc8add0478ca" />
-
 ```
+<img width="295" height="417" alt="image" src="https://github.com/user-attachments/assets/67155065-2f35-4ff0-8d32-ba3c2a9ad999" />
+
 
 ### Phase 4: Privilege Escalation
 **Vulnerability:** CVE-2023-XXXXX (Hypothetical Print Spooler Flaw)
