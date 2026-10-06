@@ -122,41 +122,9 @@ No items found that satisfy the query.
 ### Phase 5: Log Analysis
 **Sysmon Event ID 1 Findings:**
 
-**NOTE: Copy and paste your Sysmon logs into Claude and have it format it like the table below.**
+<img width="762" height="765" alt="image" src="https://github.com/user-attachments/assets/5f94c8b6-952f-455a-84de-7b963ced9f98" />
 
-<html>
-<body>
-<!--StartFragment-->
-Timestamp | Process | Parent | Command Line
--- | -- | -- | --
-22:19:44 | VmeirAs.exe (PID 664) | — | [Event 5 – Process terminated] C:\Users\CHAMPU~1\AppData\Local\Temp\VmeirAs.exe
-22:27:49 | SDXHelper.exe (PID 1472) | — | —
-22:27:49 | SDXHelper.exe (PID 5568) | — | —
-22:27:50 | <unknown process> (PID 1472) | — | [Event 22 – DNS] ecs.office.com → ecs.office.trafficmanager.net
-22:36:48 | whoami.exe (SysWOW64, PID 5424) | — | —
-22:37:01 | whoami.exe (SysWOW64, PID 4688) | — | —
-22:46:12 | services.exe (PID 628) | — | [Event 13 – Registry, T1031/T1050] HKLM\...\Services\esyywz\Start = DWORD 0x3
-22:46:12 | services.exe (PID 628) | — | [Event 13 – Registry, T1031/T1050] HKLM\...\Services\esyywz\ImagePath = cmd.exe /c echo esyywz > \\.\pipe\esyywz
-22:46:15 | leviathan.exe (PID 1608) | — | [Event 3 – Network] C:\Users\champuser\Downloads\leviathan.exe
-22:48:50 | leviathan.exe (PID 1608) | — | [Event 3 – Network] tcp, Initiated: true
-22:51:14 | svchost.exe (PID 3892) | — | —
-22:51:14 | cmd.exe (PID 1208) | — | —
-22:51:26 | VSSVC.exe (PID 200) | — | —
-22:53:23 | taskhostw.exe (PID 5748) | — | —
-22:53:23 | TrustedInstaller.exe (PID 712) | — | —
-22:53:23 | TiWorker.exe (WinSxS servicing stack, PID 6076) | — | —
-22:57:31 | taskhostw.exe (PID 4940) | — | —
-22:58:02 | SppExtComObj.exe (PID 5684) | — | [Event 22 – DNS] _ldap._tcp.dc._msdcs.WORKGROUP (status 9003)
-22:58:03 | SppExtComObj.exe (PID 5684) | — | [Event 22 – DNS] _VLMCS._TCP (status 9003)
-23:01:49 | taskhostw.exe (PID 3468) | — | —
-23:09:51 | leviathan.exe (PID 1608) | — | [Event 3 – Network] C:\Users\champuser\Downloads\leviathan.exe
-23:10:23 | taskhostw.exe (PID 2504) | — | —
-23:10:23 | TrustedInstaller.exe (PID 4136) | — | —
-23:10:23 | TiWorker.exe (WinSxS servicing stack, PID 3652) | — | —
 
-<!--EndFragment-->
-</body>
-</html>
 **Analysis:**
 The initial macro execution spawned `cmd.exe` from `WINWORD.EXE`, which is a strong indicator of compromise. However, the subsequent PowerShell execution was obfuscated and did not trigger standard AMSI logging due to a misconfigured policy.
 
