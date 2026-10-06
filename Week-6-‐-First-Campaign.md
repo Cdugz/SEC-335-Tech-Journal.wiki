@@ -123,14 +123,15 @@ No items found that satisfy the query.
 **Sysmon Event ID 1 Findings:**
 
 <img width="762" height="765" alt="image" src="https://github.com/user-attachments/assets/5f94c8b6-952f-455a-84de-7b963ced9f98" />
+<img width="732" height="784" alt="image" src="https://github.com/user-attachments/assets/0ed5162f-c9cf-4cc0-9834-8ed2156031ed" />
 
 
 **Analysis:**
-The initial macro execution spawned `cmd.exe` from `WINWORD.EXE`, which is a strong indicator of compromise. However, the subsequent PowerShell execution was obfuscated and did not trigger standard AMSI logging due to a misconfigured policy.
+The execution of the esyywz service is the most likely one to be caught by a standard security procedure, while those like leviathan.exe would likely be caught by someone going fishing instead.
 
 ## 3. Recommendations
 
-1.  Implement Application Control (WDAC) to prevent Office applications from spawning command interpreters.
-2.  Enable PowerShell Script Block Logging to capture encoded commands.
-3.  Patch the Print Spooler service or disable it if not required.
+1. Block execution permissions from user-writable paths such as Downloads or AppData.
+2. Enable "Block executable files unless they meet a prevalence, age, or trusted list criterion." within Defender Attack Surface Reduction Rules.
+3. Enable Tamper Protection.
 ```
