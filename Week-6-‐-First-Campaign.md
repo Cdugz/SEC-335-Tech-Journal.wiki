@@ -1,4 +1,3 @@
-*Note: The following is a sample of what your final report should look like.*
 
 # Penetration Test Report: Acme Corp Internal Network
 
