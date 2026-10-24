@@ -80,3 +80,6 @@
 `uname -a`
 - <img width="628" height="69" alt="image" src="https://github.com/user-attachments/assets/ace20820-2eee-4a60-a383-511f151ab1c9" />
 - `uname -a` reveals the generic system information for the device, including the hostname, kernel name, kernel version/release, and any hardware topology.
+
+## 20 More Enumeration Commands:
+
