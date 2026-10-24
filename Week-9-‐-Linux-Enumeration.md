@@ -258,3 +258,24 @@
 
 ## Script for Forwarding Outputs to output.txt:
 - <img width="628" height="546" alt="image" src="https://github.com/user-attachments/assets/c123f633-e3b4-4620-819c-5dcebac85b93" />
+
+## Compressing output.txt:
+
+**tar:**
+- `tar -czvf output.tar.gz output.txt`
+- (This uses tar and gzip together since tar only packages the file, instead of compressing it.)
+- <img width="432" height="63" alt="image" src="https://github.com/user-attachments/assets/86603060-de77-4eb9-bc6e-d327cf992bf2" />
+
+
+**gzip:**
+- `gzip -k output.txt`
+- <img width="466" height="69" alt="image" src="https://github.com/user-attachments/assets/202b9cbe-579d-4dd2-a0ea-48bc9e0cca34" />
+
+
+**zip:**
+- `zip output.zip output.txt`
+- <img width="569" height="86" alt="image" src="https://github.com/user-attachments/assets/d687599d-57fa-418b-bd76-fea9dd29c4b7" />
+
+**7z:**
+- `7z a output.7z output.txt`
+- <img width="627" height="339" alt="image" src="https://github.com/user-attachments/assets/6488e864-67f5-4ee7-a22d-4fb048b42004" />
