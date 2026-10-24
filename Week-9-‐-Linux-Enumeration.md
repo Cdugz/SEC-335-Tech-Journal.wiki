@@ -84,140 +84,140 @@
 ## 20 More Enumeration Commands:
 
 `sudo -l`
-- (ss)
+- <img width="627" height="183" alt="image" src="https://github.com/user-attachments/assets/3b7aedc6-0636-478f-ab98-1987839320c4" />
 - `sudo -l` reveals the commands the current user is permitted to run through sudo, which includes those that may not need a password.
 - MITRE ATT&CK ID: T1548.003
 
 
 
 `w; last -a`
-- (ss)
+- <img width="621" height="196" alt="image" src="https://github.com/user-attachments/assets/54d89c09-cd07-43cb-82c5-283da8c28403" />
 - `w; last -a` reveals current users, login times, originating terminals or hosts, recorded logins, and session activity.
 - MITRE ATT&CK ID: T1033
 
 
 
-`cat /home/*/.bash_history`
-- (ss)
+`cat /home/*/.bash_history` or `history`
+- <img width="600" height="545" alt="image" src="https://github.com/user-attachments/assets/53b9eb27-5a76-493f-af1b-a8c0716e774b" />
 - `cat...` reveals the bash history of a user, which can expose infrastructure topology or specific paths.
 - MITRE ATT&CK ID: T1552.003
 
 
 
 `printenv; ps eww -u "$(id -un)"`
-- (ss)
+- <img width="634" height="582" alt="image" src="https://github.com/user-attachments/assets/61ee2720-c6e5-4159-b8eb-02ce38d1ef55" />
 - `printenv...` reveals the shell configuration application settings, and executable search paths among others.
 - MITRE ATT&CK ID: T1574.007
 
 
 
-`find / -type f -perm /6000 -print #2>/dev/null`
-- (ss)
+`find / -type f -perm /6000 -print 2>/dev/null`
+- <img width="600" height="580" alt="image" src="https://github.com/user-attachments/assets/0eb66726-6847-47f4-ac8d-94ce21c11157" />
 - `find / -type f...` can reveal executables with SUID or SGID permissions, which can run with/without the owner's privileges.
 - MITRE ATT&CK ID: T1548.001
 
 
 
-`getcap -r / #2>/dev/null`
-- (ss)
+`getcap -r / 2>/dev/null`
+- <img width="630" height="267" alt="image" src="https://github.com/user-attachments/assets/f4c838d4-2dda-41ec-b058-a051b9589dbb" />
 - `getcap...` can reveal linux files that grant specific permissions without acquiring root.
 - MITRE ATT&CK ID: T1548.001
 
 
 
 `systemctl list-timers --all; ls -la /etc/cron.d /etc/cron.daily /etc/cron.hourly /etc/cron.weekly /etc/cron.monthly`
-- (ss)
+- <img width="636" height="355" alt="image" src="https://github.com/user-attachments/assets/7c7b5a0a-cb6a-42e6-b644-39a848f37f4e" />
 - `systemctl list-timers...` reveals systemd timers and cron configuration locations, which can reveal reoccurring jobs.
 - MITRE ATT&CK ID: T1053.003/T1053.006
 
 
 
 `systemctl --type=service --all --no-pager`
-- (ss)
+- <img width="642" height="499" alt="image" src="https://github.com/user-attachments/assets/1585bce6-17c5-4dfe-b57f-b9a2058eedd0" />
 - `systemctl --type=service...` can reveal service names and service states that can expose antivirus, EDR, IDS, or types of endpoint monitoring.
 - MITRE ATT&CK ID: T1518.001
 
 
 
 `apt list --installed`
-- (ss)
+- <img width="626" height="581" alt="image" src="https://github.com/user-attachments/assets/80035f1f-ba8f-4282-9744-13a344b24dba" />
 - `apt list --installed` can expose all installed services on the device.
 - MITRE ATT&CK ID: T1518
 
 
 
 `cat /proc/version`
-- (ss)
+- <img width="633" height="99" alt="image" src="https://github.com/user-attachments/assets/5be258a4-a2a9-4d4c-8b4e-b99a15d1f0e5" />
 - `cat /proc/version` can reveal the kernel release, compiler, and build info, which may help an attacker determine compatibility.
 - MITRE ATT&CK ID: T1082
 
 
 
 `findmnt; df -hT`
-- (ss)
+- <img width="628" height="435" alt="image" src="https://github.com/user-attachments/assets/d9723f35-f77a-40a6-86e5-a0ecf8577932" />
 - `findmnt; df -hT` enables an attacker to see mount points, filesystem types, disk space, and storage usage.
 - MITRE ATT&CK ID: T1082
 
 
 
-`ls -la ~/.ssh`, `cat ~/.ssh/authorized.keys`, `cat /etc/ssh/ssh_config`
-- (ss)
+`ls -la ~/.ssh`, `cat ~/.ssh/authorized_keys`, `cat /etc/ssh/ssh_config`
+- <img width="595" height="581" alt="image" src="https://github.com/user-attachments/assets/f992e7a2-ca5a-4eb1-92ab-4cbf2d3177b1" />
 - These commands can reveal SSH private key locations, authorized key files, and the local SSH config settings.
 - MITRE ATT&CK ID: T1552.004/T1098.004
 
 
 
 `ls -la /etc/shadow`
-- (ss)
+- <img width="457" height="62" alt="image" src="https://github.com/user-attachments/assets/177b250f-e976-4474-b717-1c431762f185" />
 - `ls -la /etc/shadow` can reveal file ownership, permissions, and determine whether the current user can read /etc/shadow.
 - MITRE ATT&CK ID: T1003.008
 
 
 
 `sudo journalctl -t systemd-logind -t ssh`
-- (ss)
+- <img width="625" height="143" alt="image" src="https://github.com/user-attachments/assets/1cbc2259-64e2-4ee3-a772-f8c9e9f848ed" />
 - `sudo journalctl...` can reveal any recorded failed logins and SSH authentications, which can reveal usernames, and source IPs.
 - MITRE ATT&CK ID: T1654
 
 
 
 `docker ps` and `ls -la /var/run/docker.sock /run/containerd/containerd.sock /run/crio/crio.sock`
-- (ss)
+- <img width="574" height="54" alt="image" src="https://github.com/user-attachments/assets/a6a24002-57ec-4b2f-ad01-5f48af9386b6" />
 - These commands can reveal any running containers and their container runtime socket permissions.
 - MITRE ATT&CK ID: T1613/T1611
 
 
 
 `sestatus` and `sudo aa-status`
-- (ss)
+- <img width="395" height="566" alt="image" src="https://github.com/user-attachments/assets/86e7d7a2-cf08-477c-be8e-afada1ae7ca8" />
 - These commands can reveal whether or not SELinux is running, and the overall status of AppArmor profiles which can let an attacker know how to move forward.
 - MITRE ATT&CK ID: T1518.001
 
 
 
 `exportfs -v`
-- (ss)
+- <img width="628" height="82" alt="image" src="https://github.com/user-attachments/assets/44c91b89-b5d9-4c55-a1e6-c7902fb01205" />
 - `exportfs -v` can reveal a detailed list of currently active exports + their options.
 - MITRE ATT&CK ID: T1135
 
 
 
 `hostname/hostnamectl`, `hostname -f`, `realm list`
-- (ss)
+- <img width="417" height="229" alt="image" src="https://github.com/user-attachments/assets/a6e77357-f944-478d-abb6-6ad1ffecdd75" />
 - Reveals host identity, FQDN info, and domain/realm information.
 - MITRE ATT&CK ID: T1016
 
 
 
 `find / -xdev -type f -perm -002 #2>/dev/null`
-- (ss)
+- <img width="491" height="66" alt="image" src="https://github.com/user-attachments/assets/a0eef831-be4d-45c4-9bf1-da56ad1d2ca1" />
 - Reveals any world-writable files/directories within the system.
 - MITRE ATT&CK ID: T1083
 
 
 
 `sudo lsof -nP`/`sudo lsof +L1`
-- (ss)
+- <img width="625" height="495" alt="image" src="https://github.com/user-attachments/assets/16381b73-0135-47a5-a1c6-2a9c26e25827" />
 - Reveals any files opened by running processes, including recently deleted ones that are still open.
 - MITRE ATT&CK ID: T1007
 
