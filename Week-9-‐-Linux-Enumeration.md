@@ -209,7 +209,7 @@
 
 
 
-`find / -xdev -type f -perm -002 #2>/dev/null`
+`find / -xdev -type f -perm -002 2>/dev/null`
 - <img width="491" height="66" alt="image" src="https://github.com/user-attachments/assets/a0eef831-be4d-45c4-9bf1-da56ad1d2ca1" />
 - Reveals any world-writable files/directories within the system.
 - MITRE ATT&CK ID: T1083
@@ -222,3 +222,39 @@
 - MITRE ATT&CK ID: T1007
 
 ## 5 Additional Enumeration Commands:
+
+`cat /etc/resolv.conf`
+- <img width="629" height="467" alt="image" src="https://github.com/user-attachments/assets/c551047c-56b5-4544-8b83-48ee7e4262c9" />
+- `cat /etc/resolv.conf` reveals to an attacker the configured DNS servers and resolver search domains.
+- MITRE ATT&CK ID: T1016
+
+
+
+`cat /proc/net/route`
+- <img width="633" height="308" alt="image" src="https://github.com/user-attachments/assets/e783021f-2350-43cd-98e6-1218dcf93cce" />
+- `cat /proc/net/route` can reveal to an attacker the network interfaces, destination networks, routing info, and gateways of the network.
+- MITRE ATT&CK ID: T1016
+
+
+
+`uptime`
+- <img width="585" height="53" alt="image" src="https://github.com/user-attachments/assets/eca60279-4aa5-4110-9fe9-36df94990ed4" />
+- `uptime` reveals how long the system has been running, including logged-in user count, which can help an attacker figure out activity patterns.
+- MITRE ATT&CK ID: T1082
+
+
+
+`cat /proc/modules`
+- <img width="576" height="502" alt="image" src="https://github.com/user-attachments/assets/5db6df81-30db-40a8-aaa5-11c8ebe0580e" />
+- `cat /proc/modules` reveals loaded kernel modules, their memory sizes, dependencies, and usage counts, which can reveal hardware drivers, virtualization modules, and various security modules.
+- MITRE ATT&CK ID: T1082
+
+
+
+`ulimit -a`
+- <img width="507" height="310" alt="image" src="https://github.com/user-attachments/assets/af433e75-c223-41c9-ada7-87d0861b2893" />
+- `ulimit -a` can show an attacker any limits to process counts, memory, open files, and CPU time, among others. Allows an attacker to determine the constraints of the system.
+- MITRE ATT&CK ID: T1082
+
+## Script for Forwarding Outputs to output.txt:
+- <img width="628" height="546" alt="image" src="https://github.com/user-attachments/assets/c123f633-e3b4-4620-819c-5dcebac85b93" />
