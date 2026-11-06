@@ -43,3 +43,9 @@
 - sudo dpkg -i (.deb file.deb)
 
 **[VIDEO FOR SUBMISSION](https://github.com/Cdugz/SEC-335-Tech-Journal/blob/main/backdoor.mp4)**
+
+# Stage 3: Stolen Credentials: ssh_login
+
+Screenshot of Successful Session & Workflow:
+- <img width="615" height="523" alt="image" src="https://github.com/user-attachments/assets/67d2cebe-4a86-48d0-9093-afe66ce84d03" />
+
