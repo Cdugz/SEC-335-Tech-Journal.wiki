@@ -10,7 +10,7 @@
 Hand Drawn Diagram:
 - <img width="885" height="683" alt="Untitled" src="https://github.com/user-attachments/assets/17a07c05-55bd-4d59-a24d-a89f93ab8c03" />
 
-Why can any domain user kerberoast any SPN account?
+**Why can any domain user kerberoast any SPN account?**
 - This is because Kerberos allows any valid user to get a ticket, and it will be encrypted no matter if the user was authenticated/validated or not.
 
 Attack Map:
