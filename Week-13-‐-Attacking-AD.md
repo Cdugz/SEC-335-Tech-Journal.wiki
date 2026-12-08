@@ -38,6 +38,15 @@ Attack Map:
 
 ## 5: Cracking
 
+I was unable to figure out a way to transfer the files over to the Kali VM from the target VM. I attempted:
+- SMBSharing
+- Curl
+- Python Hosting
+- meterpreter download
+- netcat
+- scp
+- wget
+
 ## 6: Golden Ticket
 
 ## 7: Post-Exploitation
